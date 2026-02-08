@@ -1,0 +1,14 @@
+{
+  "name": "codex-windows",
+  "version": "0.1.0",
+  "description": "Codex Windows desktop mock (Electron)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package:win": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}

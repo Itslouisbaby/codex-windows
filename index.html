@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codex for Windows</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-frame">
+      <header class="titlebar">
+        <div class="window-controls">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div class="titlebar-center">
+          <span class="pill">Create Codex app CTA</span>
+          <span class="repo">openai/codex</span>
+        </div>
+        <div class="titlebar-actions">
+          <button class="ghost">Open</button>
+          <button class="primary">Commit</button>
+        </div>
+      </header>
+
+      <main class="layout">
+        <aside class="sidebar">
+          <div class="sidebar-section">
+            <button class="sidebar-action">New thread</button>
+            <button class="sidebar-action">Automations</button>
+            <button class="sidebar-action">Skills</button>
+          </div>
+          <div class="sidebar-section">
+            <h4>Threads</h4>
+            <div class="thread">Codex</div>
+            <div class="thread active">Create Codex app CTA <span>4h</span></div>
+            <div class="thread">Implement dark mode <span>8h</span></div>
+            <div class="thread">ChatGPT</div>
+            <div class="thread">Voice mode shortcuts <span>2h</span></div>
+            <div class="thread">Sora</div>
+            <div class="thread">Persist prompt presets <span>5h</span></div>
+            <div class="thread">Atlas</div>
+            <div class="thread">Add Status filter facet <span>3h</span></div>
+          </div>
+        </aside>
+
+        <section class="content">
+          <div class="summary-card">
+            <h2>Create a compelling launch hero for the new Codex app on openai.com/codex</h2>
+            <p>
+              I'll update the hero copy to clearly communicate what Codex app does, add
+              outcome-focused bullets, and ensure the CTAs align with launch goals.
+            </p>
+            <div class="meta">Thought 7s · Explored 2 files</div>
+          </div>
+
+          <div class="file-list">
+            <div class="file-row">
+              <span>Edited</span>
+              <strong>hero.tsx</strong>
+              <span class="check">✓</span>
+            </div>
+            <div class="file-row">
+              <span>Edited</span>
+              <strong>build.py</strong>
+              <span class="check">✓</span>
+            </div>
+          </div>
+
+          <div class="summary-note">
+            Updated the launch hero to emphasize real developer outcomes (repo understanding,
+            safe execution, PR delivery), and aligned the CTAs with launch intent.
+          </div>
+
+          <div class="composer">
+            <span>Ask Codex anything</span>
+            <div class="composer-actions">
+              <button class="ghost">+</button>
+              <span class="model">GPT-5.3-Codex</span>
+              <button class="send">→</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="right-panel">
+          <div class="panel-header">
+            <span>2 files changed</span>
+            <span class="delta">+9 -6</span>
+          </div>
+
+          <div class="code-card">
+            <div class="code-title">src/hero.tsx</div>
+            <pre><code>- eyebrow: "New",
+- title: "Codex",
+- subtitle: "AI for developers",
++ eyebrow: "Introducing",
++ title: "Codex app",
++ subtitle: "Your AI pair programmer",
++ primaryCta: "Get started",
++ secondaryCta: "Download the CLI"</code></pre>
+          </div>
+
+          <div class="code-card">
+            <div class="code-title">tools/build.py</div>
+            <pre><code>def build():
+    print("building")
++   print("building launch hero…")
+
+if __name__ == "__main__":
+    build()</code></pre>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
